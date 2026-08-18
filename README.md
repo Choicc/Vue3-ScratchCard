@@ -1,3 +1,5 @@
+
+
 ### Vue3  刮奖组件
 
 一个使用Vue3 + typescript 实现的刮刮乐,刮奖组件,canvas宽高根据用户设置的奖品样式自适应宽高
@@ -12,7 +14,7 @@
 
 ### 使用教程
 
-1.将/src/components下ScratchCard.vue复制到自己的项目中
+1.将/src/components下StratchCard.vue复制到自己的项目中
 
 2.在需要的页面导入完成配置,并将自定义奖品内容放入默认插槽,如**/src/App.vue** 
 
